@@ -1,0 +1,218 @@
+/* CSS Variables and Reset */
+:root {
+    --color-bg: #f4f4f4;
+    --color-text: #222;
+    --color-primary: #007bff;
+    --color-primary-dark: #0056b3;
+    --color-accent: #28a745;
+    --color-accent-dark: #218838;
+    --color-white: #ffffff;
+    --max-width: 1100px;
+    --gap: 1rem;
+    --radius: 6px;
+    --shadow: 0 2px 5px rgba(0,0,0,0.08);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, "Noto Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Skip link for accessibility */
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+.skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+    width: auto;
+    height: auto;
+    padding: 0.5rem 1rem;
+    background: var(--color-primary);
+    color: var(--color-white);
+    border-radius: var(--radius);
+    z-index: 1000;
+}
+
+header {
+    background: linear-gradient(180deg, var(--color-primary) 0%, #0a66d6 100%);
+    color: var(--color-white);
+}
+
+.header-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-inner h1 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.header-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+/* Navigation */
+nav {
+    background: var(--color-primary-dark);
+}
+
+nav ul {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0.5rem;
+    display: flex;
+    gap: var(--gap);
+    list-style: none;
+    justify-content: center;
+}
+
+nav a {
+    color: var(--color-white);
+    padding: 10px 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+nav a:focus,
+nav a:hover {
+    background: rgba(255,255,255,0.08);
+    outline: none;
+}
+
+/* Hero */
+.hero {
+    background-color: #e9ecef;
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.hero h2 {
+    margin: 0 0 0.5rem 0;
+    font-size: clamp(1.25rem, 3vw, 2rem);
+}
+
+.hero p {
+    margin: 0 0 1rem 0;
+    color: #444;
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    background-color: var(--color-accent);
+    color: var(--color-white);
+    padding: 0.5rem 0.9rem;
+    border: none;
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn:hover,
+.btn:focus {
+    background-color: var(--color-accent-dark);
+}
+
+/* Sections */
+.section {
+    padding: 1.25rem;
+    margin: 1rem auto;
+    background-color: var(--color-white);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    max-width: var(--max-width);
+}
+
+.section h2 {
+    margin-top: 0;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+footer a {
+    color: rgba(255,255,255,0.95);
+}
+
+/* Responsive navigation for small screens */
+@media (max-width: 700px) {
+    nav ul {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+}
+
+/* Focus-visible for keyboard users */
+:focus {
+    outline: none;
+}
+
+:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+/* Light / Dark theme classes */
+.light {
+    --color-bg: #f4f4f4;
+    --color-text: #222;
+}
+
+.dark {
+    --color-bg: #121212;
+    --color-text: #e6e6e6;
+    --color-primary: #0a66d6;
+    --color-primary-dark: #084e9a;
+    --color-accent: #1db954;
+    --color-accent-dark: #17a44a;
+}
+
+/* Utility */
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1rem;
+}

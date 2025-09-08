@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boas Práticas no Desenvolvimento Web</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Boas Práticas no Desenvolvimento Web</h1>
+    <section>
+      <h2>Acessibilidade</h2>
+      <p>Desenvolva sites que todos possam usar, incluindo pessoas com deficiência. Use textos alternativos em imagens, contraste adequado e navegação por teclado.</p>
+      <pre><code>&lt;img src="logo.png" alt="Logo da empresa"&gt;
+&lt;button aria-label="Fechar"&gt;X&lt;/button&gt;</code></pre>
+      <ul>
+        <li>Use <code>alt</code> em imagens.</li>
+        <li>Garanta contraste entre texto e fundo.</li>
+        <li>Teste navegação sem mouse.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Semântica</h2>
+      <p>Utilize as tags HTML corretas para cada tipo de conteúdo. Isso melhora SEO, acessibilidade e manutenção.</p>
+      <pre><code>&lt;header&gt;Cabeçalho&lt;/header&gt;
+&lt;nav&gt;Menu&lt;/nav&gt;
+&lt;main&gt;Conteúdo principal&lt;/main&gt;
+&lt;footer&gt;Rodapé&lt;/footer&gt;</code></pre>
+      <ul>
+        <li>Prefira <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code> e <code>&lt;nav&gt;</code> ao invés de <code>&lt;div&gt;</code> genérico.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Responsividade</h2>
+      <p>Garanta que o site funcione bem em diferentes tamanhos de tela usando CSS responsivo.</p>
+      <pre><code>@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+}</code></pre>
+      <ul>
+        <li>Use <code>media queries</code> para adaptar o layout.</li>
+        <li>Teste em dispositivos móveis e desktops.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Organização de código</h2>
+      <p>Mantenha o código limpo, comentado e separado em arquivos. Use nomes claros para variáveis, funções e classes.</p>
+      <pre><code>// Exemplo de organização em CSS
+/* src/css/styles.css */
+
+// Exemplo de comentário em JavaScript
+// Função para validar formulário
+function validarFormulario() {
+  // ...código...
+}</code></pre>
+      <ul>
+        <li>Separe HTML, CSS e JavaScript em arquivos diferentes.</li>
+        <li>Comente trechos importantes.</li>
+        <li>Evite duplicação de código.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Versionamento (Git/GitHub)</h2>
+      <p>Utilize sistemas de versionamento para controlar alterações e colaborar em projetos.</p>
+      <pre><code># Comandos básicos do Git
+git init
+git add .
+git commit -m "Primeiro commit"
+git push origin main</code></pre>
+      <ul>
+        <li>Faça commits frequentes e com mensagens claras.</li>
+        <li>Use branches para novas funcionalidades.</li>
+        <li>Colabore usando GitHub.</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
